@@ -1,7 +1,7 @@
 import ZepPicOne from '/ZeppelinSymbolOne.png'
 import ZepPicTwo from '/ZeppelinSymbolTwo.png'
 import ZepPicThree from '/ZeppelinSymbolThree.png'
-import ZepPicFour from '/ZeppelinSymbolFour.png'
+// import ZepPicFour from '/ZeppelinSymbolFour.png'
 import ZepPicFive from '/ZeppelinSymbolFive.png'
 
 const navLinks = [
@@ -23,12 +23,12 @@ const navLinks = [
         pic: ZepPicThree,
         id: 3
     },
-    {
-        title: 'Testimonials',
-        href: '#Testimonials',
-        pic: ZepPicFour,
-        id: 4
-    },
+    // {
+    //     title: 'Testimonials',
+    //     href: '#Testimonials',
+    //     pic: ZepPicFour,
+    //     id: 4
+    // },
     {
         title: 'Contact',
         href: '#Contact',
