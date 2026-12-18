@@ -23,10 +23,6 @@ A professional website for Led Detroi built with React, styled with Tailwind, an
 
 [Server Github Repository](https://github.com/KKurzawa/led-detroit-server)
 
-## Credits
-
-n/a
-
 ## Questions
 
 [Github Profile](https://github.com/KKurzawa)
